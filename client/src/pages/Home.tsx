@@ -375,7 +375,7 @@ const workoutData: Phase[] = [
         sessions: [
           {
             session: 1,
-            quote: "VANISHA...YOU'RE SMASHING IT",
+            quote: "ASH...YOU'RE SMASHING IT",
             exercises: {
               'Warm Up': [
                 { name: 'Warm Up Track', reps: '5 mins' },
@@ -423,7 +423,7 @@ const workoutData: Phase[] = [
         sessions: [
           {
             session: 1,
-            quote: "VANISHA...REFLECT, ENJOY, APPRECIATE YOUR HARWORK",
+            quote: "ASH...REFLECT, ENJOY, APPRECIATE YOUR HARWORK",
             exercises: {
               'Warm Up': [
                 { name: 'Warm Up Track', reps: '5 mins' },
@@ -443,7 +443,7 @@ const workoutData: Phase[] = [
           },
           {
             session: 2,
-            quote: "VANISHA...YOU'VE COME A LONG WAY, NEXT WEEK WE PUSH HARD",
+            quote: "ASH...YOU'VE COME A LONG WAY, NEXT WEEK WE PUSH HARD",
             exercises: {
               'Warm Up': [
                 { name: 'Warm Up Track', reps: '5 mins' },
@@ -522,7 +522,7 @@ const workoutData: Phase[] = [
         sessions: [
           {
             session: 1,
-            quote: 'WE BUILT DIFFERENT! TEAM VANISHA LET\'S GO!',
+            quote: 'WE BUILT DIFFERENT! TEAM ASH LET\'S GO!',
             exercises: {
               'Warm Up': [
                 { name: 'Warm Up Track', reps: '5 mins' },
@@ -570,7 +570,7 @@ const workoutData: Phase[] = [
         sessions: [
           {
             session: 1,
-            quote: 'YOU GOT THIS VANISHA. YOU OWN THAT BAR!',
+            quote: 'YOU GOT THIS ASH. YOU OWN THAT BAR!',
             exercises: {
               'Warm Up': [
                 { name: 'Warm Up Track', reps: '5 mins' },
@@ -720,7 +720,7 @@ const workoutData: Phase[] = [
         sessions: [
           {
             session: 1,
-            quote: 'THE SUN IS COMING OUT, THE WEATHER IS GETTING HOTTER. VANISHA IS SMASHING IT AND GOING TO BE READY',
+            quote: 'THE SUN IS COMING OUT, THE WEATHER IS GETTING HOTTER. ASH IS SMASHING IT AND GOING TO BE READY',
             exercises: {
               'Warm Up': [
                 { name: 'Warm Up Track', reps: '5 mins' },
@@ -902,7 +902,7 @@ export default function Home() {
       {/* Sticky Header */}
       <header className={`sticky top-0 z-50 bg-card border-b border-border transition-all duration-300 ${isScrolled ? 'py-2 md:py-3' : 'py-8 mb-8'}`}>
         <div className="container">
-          <h1 className={`phase-header transition-all duration-300 ${isScrolled ? 'text-xl md:text-2xl' : 'text-4xl md:text-5xl'}`}>VANISHA'S WORKOUT PLAN</h1>
+          <h1 className={`phase-header transition-all duration-300 ${isScrolled ? 'text-xl md:text-2xl' : 'text-4xl md:text-5xl'}`}>ASH'S WORKOUT PLAN</h1>
           {!isScrolled && <p className="text-muted-foreground text-lg mt-2">16-Week Progressive Training Program</p>}
         </div>
       </header>
