@@ -396,7 +396,7 @@ const workoutData: Phase[] = [
           },
           {
             session: 2,
-            quote: 'You got this Vanishaben!',
+            quote: 'You got this Ash!',
             exercises: {
               'Warm Up': [
                 { name: 'Warm Up Track', reps: '5 mins' },
