@@ -958,20 +958,7 @@ export default function Home() {
           </section>
         ))}
 
-        {/* Goals Section */}
-        <section className="mt-16 pt-12 border-t border-border">
-          <h2 className="phase-header mb-8">Your Goals</h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div className="exercise-card">
-              <h3 className="font-bold text-accent text-xl mb-2">Ricki's Wedding</h3>
-              <p className="text-foreground">Look and feel your absolute best for this special celebration.</p>
-            </div>
-            <div className="exercise-card">
-              <h3 className="font-bold text-accent text-xl mb-2">Canada August 2026</h3>
-              <p className="text-foreground">Build strength and confidence for your summer adventure.</p>
-            </div>
-          </div>
-        </section>
+
       </main>
     </div>
   );
